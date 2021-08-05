@@ -4,7 +4,7 @@ The qtext API provides various functions centered around the term API. It's name
 
 ### Background and text color functions
 
-`qtext.blit()` is used to write text to the screen using a specified background color, along with the option to make a newline on the screen like how `print()` does (which for now is unavailable to monitors). `qtext.blit()` uses the current text color, and then reverts back to the old background color after the string has been written to the display. It has the option to be used on a monitor instead of a computer, but for now, you cannot make it automatically add a newline.
+`qtext.blit()` is used to write text to the screen using a specified background color, along with the option to make a newline on the screen like how `print()` does. `qtext.blit()` uses the current text color, and then reverts back to the old background color after the string has been written to the display. It has the option to be used on a monitor instead of a computer.
 
 `qtext.blit()` accepts:
 1. string: Text to write
@@ -25,9 +25,6 @@ qtext.tlit("Tomatoes", colors.red, true)
 -- Example usage which writes the text "Oranges" to a monitor on top of the computer with an orange text color
 local myMonitor = peripheral.wrap("top")
 qtext.tlit("Oranges", colors.orange, false, myMonitor)
-
--- Don't do this! Automatic newlines with monitors do not work for now with both qtext.blit() and qtext.tlit().
-qtext.blit("Pears", colors.red, true, myMonitor)
 ```
 
 ## Cursor functions
