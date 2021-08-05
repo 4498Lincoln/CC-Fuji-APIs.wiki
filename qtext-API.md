@@ -2,6 +2,24 @@ The qtext API provides various functions centered around the term API. It's name
 
 ## Text functions
 
+### Emulating print() on monitors
+
+`qtext.emPrint()` allows you to mimic the `print()` function by going to the next line and automatically scrolling if necessary.
+
+`qtext.emPrint()` accepts:
+1. string: Text to write
+2. _table_: Functions provided by a monitor you want to use. These can be retrieved using `peripheral.wrap()`. If nothing is provided, then the computer's screen is used.
+
+Italics means optional.
+```
+-- Example usage which "prints" the variable i from a for loop to a monitor on top of the computer, demonstrating the newline functionality
+local myMonitor = peripheral.wrap("top")
+for i=1,35 do
+    qtext.emPrint(i, myMonitor)
+    qtext.emPrint(i, myMonitor)
+end
+```
+
 ### Background and text color functions
 
 `qtext.blit()` is used to write text to the screen using a specified background color, along with the option to make a newline on the screen like how `print()` does. `qtext.blit()` uses the current text color, and then reverts back to the old background color after the string has been written to the display. It has the option to be used on a monitor instead of a computer.
