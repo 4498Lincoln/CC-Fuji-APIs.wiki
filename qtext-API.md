@@ -109,17 +109,17 @@ They both accept:
 ```lua
 -- Example usage of qtext.setCursorX()
 local defaultGateValues = {
- ["orange"] = false
+ ["orange"] = false,
  ["blue"] = true
 }
 
 term.write("Orange gate")
 qtext.setCursorX(20)
-term.write("Default: " .. tostring(defaultGateValues["orange"]))
+print("Default: " .. tostring(defaultGateValues["orange"]))
 
 term.write("Blue gate")
 qtext.setCursorX(20)
-term.write("Default: " .. tostring(defaultGateValues["blue"]))
+print("Default: " .. tostring(defaultGateValues["blue"]))
 
 --[[ This should output:
 Orange gate        Default: false
