@@ -11,7 +11,7 @@ The qtext API provides various functions centered around the term API. It's name
 2. _table_: Functions provided by a monitor you want to use. These can be retrieved using `peripheral.wrap()`. If nothing is provided, then the computer's screen is used.
 
 Italics means optional.
-```
+```lua
 -- Example usage which "prints" the variable i from a for loop to a monitor on top of the computer, demonstrating the newline functionality
 local myMonitor = peripheral.wrap("top")
 for i=1,35 do
@@ -33,7 +33,7 @@ end
 Italics means optional.
 
 There is another function called `qtext.tlit()` which is almost identical to `qtext.blit()`, except it controls the text color and not the background color.
-```
+```lua
 -- Example usage which writes the text "Hello world!" to the screen with a green background
 qtext.blit("Hello world!", colors.green)
 
@@ -57,7 +57,7 @@ qtext.tlit("Oranges", colors.orange, false, myMonitor)
 2. _table_: Functions provided by a monitor you want to use. These can be retrieved using `peripheral.wrap()`. If nothing is provided, then the computer's screen is used.
 
 Italics means optional.
-```
+```lua
 -- Print "Parent A" to 1, 1, and then several other strings on different lines
 term.clear()
 term.setCursorPos(1, 1)
@@ -106,7 +106,7 @@ They both accept:
 1. number: x/y position to set independently (for example, setting the x of the cursor while leaving the y of the cursor unchanged)
 2. _table_: Functions provided by a monitor you want to use. These can be retrieved using `peripheral.wrap()`. If nothing is provided, then the computer's screen is used.
 
-```
+```lua
 -- Example usage of qtext.setCursorX()
 local defaultGateValues = {
  ["orange"] = false
